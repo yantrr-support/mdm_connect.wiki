@@ -1,6 +1,11 @@
 Welcome to the mdm_connect wiki!
 ==Output of files==
 
+Note: AT COMMAND port here is = ttyUSB2
+AT Data port used for WVDIAL is  = ttyUSB0
+
+Having two dedicated port can query modem independently. Also all the python code here are blocking call. Kindly contact us for non-blocking more advanced version for the code.
+
 ====YTR_SER.py====
 This file is for loading the settings.txt and then check the AT COMMAND 
 <pre>
