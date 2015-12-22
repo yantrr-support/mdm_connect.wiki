@@ -1,10 +1,19 @@
 Welcome to the mdm_connect wiki!
 ==Output of files==
 
-===YTR_SER.py===
-This file is for loading the settings.txt 
+h2.YTR_SER.py
+This file is for loading the settings.txt and then check the AT COMMAND 
+<pre>
+OPENING MODEM SERIAL  CONNECTION#######
+Port: /dev/ttyUSB2
+Baud: 115200
+################################
+SENT COMMAND AT
+ response: ['AT', 'OK']
+Modem replied, communications OK.....
+</pre>
 
-Output for netReg.py
+h2.Output for netReg.py
 <pre>
 === Output of netReg.py ===
 OPENING MODEM SERIAL  CONNECTION#######
@@ -20,3 +29,47 @@ SENT COMMAND AT+CREG?
  response: ['AT+CREG?', '+CREG: 2,1, 9D68, 8FEDAB7', '', 'OK']
 
 </pre>
+
+h2. Output of wvdial.py
+
+This is where we run the wvdial.conf using wvdial binary as subprocess. The example uses wad.conf which is for tmobile USA, one can edit the same for their network
+
+<pre>
+OPENING MODEM SERIAL  CONNECTION#######
+Port: /dev/ttyUSB2
+Baud: 115200
+################################
+SENT COMMAND AT
+ response: ['AT', 'OK']
+Modem replied, communications OK.....
+starting Wvdial connect
+--> WvDial: Internet dialer version 1.61
+--> Initializing modem.
+--> Sending: ATZ
+ATZ
+OK
+--> Sending: ATZ
+ATZ
+OK
+--> Sending: ATQ0 V1 E1 S0=0 &C1 &D2 +FCLASS=0
+ATQ0 V1 E1 S0=0 &C1 &D2 +FCLASS=0
+OK
+--> Sending: AT+CGDCONT=3,"IP","epc.tmobile.com"
+AT+CGDCONT=3,"IP","epc.tmobile.com"
+OK
+--> Modem initialized.
+--> Sending: ATDT*99***1#
+--> Waiting for carrier.
+ATDT*99***1#
+CONNECT
+--> Carrier detected.  Starting PPP immediately.
+--> Starting pppd at Mon Dec 21 23:27:59 2015
+--> Pid of pppd: 1707
+--> Using interface ppp0
+--> local  IP address 100.155.141.30
+--> remote IP address 10.64.64.64
+--> primary   DNS address 10.177.0.34
+--> secondary DNS address 10.168.183.116
+
+</pre>
+
