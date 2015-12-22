@@ -1,7 +1,11 @@
 Welcome to the mdm_connect wiki!
+==Output of files==
+
+===YTR_SER.py===
+This file is for loading the settings.txt 
 
 Output for netReg.py
-{/
+<pre>
 === Output of netReg.py ===
 OPENING MODEM SERIAL  CONNECTION#######
 Port: /dev/ttyUSB2
@@ -14,9 +18,5 @@ SENT COMMAND AT+CREG=2
  response: ['AT+CREG=2', 'OK']
 SENT COMMAND AT+CREG?
  response: ['AT+CREG?', '+CREG: 2,1, 9D68, 8FEDAB7', '', 'OK']
-/}
 
-
-***
-
-***
+</pre>
