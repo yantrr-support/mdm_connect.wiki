@@ -1,7 +1,7 @@
 Welcome to the mdm_connect wiki!
 ==Output of files==
 
-h2.YTR_SER.py
+====YTR_SER.py====
 This file is for loading the settings.txt and then check the AT COMMAND 
 <pre>
 OPENING MODEM SERIAL  CONNECTION#######
@@ -13,7 +13,7 @@ SENT COMMAND AT
 Modem replied, communications OK.....
 </pre>
 
-h2.Output for netReg.py
+====Output for netReg.py====
 <pre>
 === Output of netReg.py ===
 OPENING MODEM SERIAL  CONNECTION#######
@@ -30,7 +30,7 @@ SENT COMMAND AT+CREG?
 
 </pre>
 
-h2. Output of wvdial.py
+====Output of wvdial.py====
 
 This is where we run the wvdial.conf using wvdial binary as subprocess. The example uses wad.conf which is for tmobile USA, one can edit the same for their network
 
